@@ -1,0 +1,108 @@
+@font-face {
+    font-family: bigg;
+    src: url(./bbt-signature-logo.webp);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+}
+
+#header{
+    width: 100%;
+    padding: 20px 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: black;
+}
+
+#logo img {
+  width: 200px;   /* adjust size */
+  height: auto;
+  object-fit: contain;
+}
+
+
+#nav{
+    display: flex;
+    gap: 19px;
+}
+
+#nav h4{
+    font-size: 16px;
+    font-weight: 350;
+    color: white;
+    white-space: nowrap;
+}
+
+#menu{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: white;
+    font-size: 15px;
+}
+
+
+#lines span{
+    display: block;
+    width: 25px;
+    height: 2px;
+    background: white;
+    margin: 5px 0;
+}
+
+#center{
+    height: 90%;
+    width: 100%;
+    background-image: url(https://www.bigboytoyz.com/images/hp-banner-desk.webp);
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding: 120px;
+    color: white; 
+}
+#center h5{
+    font-size: 18px;
+    font-weight: 320;
+    margin-bottom:20px;
+}
+
+#center h1{
+    font-size: 70px;
+    font-weight: 300;
+    margin-bottom: 35px;
+}
+
+#search-area{
+    display: flex;
+    justify-content: center;
+    gap: 21px;
+}
+
+#search-area input{
+    width: 350px;
+    padding: 16px;
+    border-radius: 30px;
+    border: 1px solid white;
+    outline: none;
+    background: transparent;
+    color: white;
+
+}
+
+#search-area button{
+    padding: 15px 30px;
+    border-radius: 30px;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;   
+}
